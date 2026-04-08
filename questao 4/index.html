@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Modo Invencível</title>
+
+  <style>
+    body {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      transition: 0.5s;
+    }
+
+    img {
+      width: 250px;
+      margin-top: 40px;
+      transition: 0.5s;
+    }
+
+    button {
+      margin-top: 30px;
+      padding: 15px 25px;
+      font-size: 18px;
+      background-color: yellow;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .modo-invencivel {
+      background-color: #0a1a3f; /* azul escuro estilo novo uniforme */
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1 id="texto">Uniforme Clássico 🟡🔵</h1>
+
+  <!-- imagem inicial -->
+  <img id="personagem" src="https://i.imgur.com/4AiXzf8.jpeg">
+
+  <br>
+
+  <button onclick="trocarModo()">Ativar Modo Invencível 💥</button>
+
+  <script>
+    function trocarModo() {
+      let body = document.body;
+      let texto = document.getElementById("texto");
+      let img = document.getElementById("personagem");
+
+      body.classList.toggle("modo-invencivel");
+
+      if (texto.innerText === "Uniforme Clássico 🟡🔵") {
+        texto.innerText = "Uniforme Azul & Preto 🖤🔵";
+        img.src = "https://preview.redd.it/black-and-blue-suit-invincible-from-invincible-v0-c52os7su2xee1.jpg?width=429&format=pjpg&auto=webp&s=d6a1a95b4654d9700c9421144b339a3b5fff6aaa"; // nova roupa
+      } else {
+        texto.innerText = "Uniforme Clássico 🟡🔵";
+        img.src = "https://static.wikia.nocookie.net/liga-da-zueira-oficial/images/0/00/Invenc%C3%ADvel_%28Traje_Base_TV%29.png/revision/latest/scale-to-width-down/600?cb=20250811152154&path-prefix=pt-br"; // roupa antiga
+      }
+    }
+  </script>
+
+</body>
+</html>
